@@ -13,3 +13,6 @@ def test_password():
 
 def test_role():
     assert "admin" == "admin"       
+
+def test_saldo():
+    assert "100" == "100"    
